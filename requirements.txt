@@ -1,0 +1,11 @@
+# MCP SDK
+mcp>=1.0.0
+
+# HTTP requests for weather API
+requests>=2.31.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Async support
+asyncio>=3.4.3
